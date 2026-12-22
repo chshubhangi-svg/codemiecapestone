@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-atlassian"],
+      "env": {
+        "ATLASSIAN_URL": "${JIRA_BASE_URL}",
+        "ATLASSIAN_EMAIL": "${JIRA_EMAIL}",
+        "ATLASSIAN_API_TOKEN": "${JIRA_API_TOKEN}",
+        "ATLASSIAN_SERVICES": "jira"
+      }
+    },
+    "confluence": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-atlassian"],
+      "env": {
+        "ATLASSIAN_URL": "${CONFLUENCE_BASE_URL}",
+        "ATLASSIAN_EMAIL": "${CONFLUENCE_EMAIL}",
+        "ATLASSIAN_API_TOKEN": "${CONFLUENCE_API_TOKEN}",
+        "ATLASSIAN_SERVICES": "confluence"
+      }
+    }
+  }
+}

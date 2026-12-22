@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>🎓 Student Management System</h1>
+    </header>
+
+    <div class="container">
+        <div id="flash" class="flash" style="display:none;"></div>
+
+        <!-- List view -->
+        <section id="listView">
+            <div class="toolbar">
+                <input type="text" id="searchInput" placeholder="Search by name, roll no, course">
+                <button class="btn" id="addBtn">+ Add Student</button>
+            </div>
+
+            <table id="studentsTable">
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Grade</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="studentsBody"></tbody>
+            </table>
+
+            <div id="emptyState" class="empty-state" style="display:none;">
+                <p>No students found. Click "+ Add Student" to get started.</p>
+            </div>
+        </section>
+
+        <!-- Form view -->
+        <section id="formView" style="display:none;">
+            <a href="#" class="back-link" id="backLink">&larr; Back to list</a>
+            <div class="card">
+                <h2 id="formTitle">Add Student</h2>
+                <form id="studentForm">
+                    <input type="hidden" id="studentId">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rollNumber">Roll Number *</label>
+                        <input type="text" id="rollNumber" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="course">Course</label>
+                        <input type="text" id="course">
+                    </div>
+                    <div class="form-group">
+                        <label for="grade">Grade</label>
+                        <input type="text" id="grade">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn" type="submit">Save</button>
+                        <a class="btn btn-secondary" href="#" id="cancelBtn">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

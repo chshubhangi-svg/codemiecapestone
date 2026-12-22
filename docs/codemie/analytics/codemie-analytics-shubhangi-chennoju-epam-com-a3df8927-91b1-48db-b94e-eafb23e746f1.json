@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-22T10:06:07.126Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 379404,
+      "turns": 10,
+      "files": 3,
+      "netLines": 0,
+      "toolCallsTotal": 11,
+      "toolSuccessRate": 81.8,
+      "totalCostUSD": 1.6655886,
+      "cacheReadCostUSD": 0.15117360000000002,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "shubhangi_chennoju@epam.com",
+    "periodStart": "2026-12-22T09:59:26.239Z",
+    "periodEnd": "2026-12-22T10:05:45.643Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "a3df8927-91b1-48db-b94e-eafb23e746f1",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "add github mcp server and and let me know where to add api token",
+      "project": "C:\\Users\\shubhangi_chennoju\\Downloads\\codemie",
+      "branch": "HEAD",
+      "startTime": 1797933566239,
+      "durationMs": 379404,
+      "turns": 10,
+      "fileOps": 3,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 0,
+      "filesWritten": 0,
+      "filesEdited": 0,
+      "toolCallsTotal": 11,
+      "toolCallsSuccess": 9,
+      "toolCallsFailure": 2,
+      "models": [
+        "claude-sonnet-4-6-vertex"
+      ],
+      "languages": [
+        "json"
+      ],
+      "tools": [
+        {
+          "toolName": "Glob",
+          "totalCalls": 5,
+          "successCount": 5,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 4,
+          "successCount": 3,
+          "failureCount": 1,
+          "successRate": 75
+        },
+        {
+          "toolName": "Edit",
+          "totalCalls": 1,
+          "successCount": 0,
+          "failureCount": 1,
+          "successRate": 0
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 16,
+        "output": 6715,
+        "cacheRead": 503912,
+        "cacheCreation": 235607,
+        "cacheCreation1h": 235607,
+        "total": 746250
+      },
+      "costUSD": 1.6655886,
+      "cacheReadCostUSD": 0.15117360000000002,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-6",
+          "tokens": {
+            "input": 16,
+            "output": 6715,
+            "cacheRead": 503912,
+            "cacheCreation": 235607,
+            "cacheCreation1h": 235607,
+            "total": 746250
+          },
+          "costUSD": 1.6655886,
+          "unpriced": false
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\shubhangi_chennoju\\.claude\\projects\\C--Users-shubhangi-chennoju-Downloads-codemie\\c20aa93c-27eb-479f-a5e5-694846acb276.jsonl",
+      "costSeries": [
+        {
+          "t": 1797933641257,
+          "cost": 0.219828,
+          "tokens": 36341
+        },
+        {
+          "t": 1797933644995,
+          "cost": 0.440367,
+          "tokens": 72906
+        },
+        {
+          "t": 1797933652263,
+          "cost": 0.4548348,
+          "tokens": 109746
+        },
+        {
+          "t": 1797933664680,
+          "cost": 0.6884388,
+          "tokens": 147521
+        },
+        {
+          "t": 1797933683519,
+          "cost": 1.0695603,
+          "tokens": 244787
+        },
+        {
+          "t": 1797933689516,
+          "cost": 1.454523,
+          "tokens": 342980
+        },
+        {
+          "t": 1797933721834,
+          "cost": 1.5195537,
+          "tokens": 442966
+        },
+        {
+          "t": 1797933745466,
+          "cost": 1.5620882999999999,
+          "tokens": 543035
+        },
+        {
+          "t": 1797933771106,
+          "cost": 1.5951612,
+          "tokens": 643317
+        },
+        {
+          "t": 1797933945643,
+          "cost": 1.6655886,
+          "tokens": 746250
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 1.6655886,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1797933945643,
+      "rootOwnTokens": {
+        "input": 16,
+        "output": 6715,
+        "cacheRead": 503912,
+        "cacheCreation": 235607,
+        "cacheCreation1h": 235607,
+        "total": 746250
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1797933641257,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.219828,
+          "tokens": 36341
+        },
+        {
+          "t": 1797933644995,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.220539,
+          "tokens": 36565
+        },
+        {
+          "t": 1797933652263,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.0144678,
+          "tokens": 36840
+        },
+        {
+          "t": 1797933664680,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.233604,
+          "tokens": 37775
+        },
+        {
+          "t": 1797933683519,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.3811215,
+          "tokens": 97266
+        },
+        {
+          "t": 1797933689516,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.3849627,
+          "tokens": 98193
+        },
+        {
+          "t": 1797933721834,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.0650307,
+          "tokens": 99986
+        },
+        {
+          "t": 1797933745466,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.0425346,
+          "tokens": 100069
+        },
+        {
+          "t": 1797933771106,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.0330729,
+          "tokens": 100282
+        },
+        {
+          "t": 1797933945643,
+          "model": "claude-sonnet-4-6",
+          "costUSD": 0.0704274,
+          "tokens": 102933
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
